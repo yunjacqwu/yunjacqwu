@@ -24,7 +24,7 @@
 </td>
 <td width="33%" valign="top">
 <h3>Momentum</h3>
-<p>83 contributions · 9 active days · 6 day streak</p>
+<p>81 contributions · 9 active days · 6 day streak</p>
 </td>
 </tr>
 </table>
