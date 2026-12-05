@@ -16,7 +16,7 @@
 <tr>
 <td width="33%" valign="top">
 <h3>Role fit</h3>
-<p>Frontend or full-stack engineer · JavaScript · PHP · CSS</p>
+<p>Frontend or Full Stack Engineer · React.js · Node.js · Express.js · PHP · MySQL · Tailwind CSS · REST API · Git</p>
 </td>
 <td width="33%" valign="top">
 <h3>Public proof</h3>
