@@ -24,7 +24,7 @@
 </td>
 <td width="33%" valign="top">
 <h3>Momentum</h3>
-<p>167 contributions · 18 active days · 15 day streak</p>
+<p>173 contributions · 19 active days · 16 day streak</p>
 </td>
 </tr>
 </table>
@@ -44,10 +44,10 @@
 ## 🚀 Infrastructure shipped
 
 <!-- REPOS:START -->
+- **[personal-portfolio](https://github.com/yunjacqwu/personal-portfolio)** — Personal portfolio website built with Next.js and TypeScript.
 - **[universe](https://github.com/yunjacqwu/universe)**
 - **[yunjacs-laravel](https://github.com/yunjacqwu/yunjacs-laravel)** — YUNJACS shoe shop, migrated from PHP to Laravel + Tailwind
 - **[yunjacs-shoe-website](https://github.com/yunjacqwu/yunjacs-shoe-website)** — Build Shoe Website with HTML, CSS, JS, PHP, MYSQL (Work In Progress)
-- **[personal-portfolio](https://github.com/yunjacqwu/personal-portfolio)** — Personal portfolio website built with Next.js and TypeScript.
 - **[Security-Report](https://github.com/yunjacqwu/Security-Report)** — Aplikasi pelaporan keamanan dan kebersihan berbasis web
 - **[Sistem-Verifikasi-Pensiunan](https://github.com/yunjacqwu/Sistem-Verifikasi-Pensiunan)** — Aplikasi web untuk verifikasi kelangsungan hidup pensiunan Dana Pensiun Pegawai Perum Peruri
 <!-- REPOS:END -->
